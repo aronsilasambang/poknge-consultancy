@@ -16,7 +16,7 @@ var SITE_CONFIG = {
   phoneDisplay: "+675 7381 0309",
 
   // Business email — receives email-link messages AND enquiry form messages
-  email: "asilasambang@gmail.com",
+  email: "pokngeconsultancy@gmail.com",
 
   // The message that is pre-typed when a visitor opens WhatsApp
   whatsappMessage: "Hello Poknge Consultancy, I would like to enquire about your services.",
